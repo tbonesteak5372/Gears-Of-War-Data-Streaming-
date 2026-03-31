@@ -8,12 +8,10 @@ from apache_beam.io import WriteToBigQuery
 from apache_beam.transforms import window
 from apache_beam.options.pipeline_options import GoogleCloudOptions
 from apache_beam.options.pipeline_options import StandardOptions
-from apache_beam.runners import dataflow, direct
 
 def run():
 
     """Runs Apache Beam Script using Dataflow Runner"""
-
 
     # Command line arguments
     parser = argparse.ArgumentParser(description='Load from Json into BigQuery')
@@ -79,9 +77,6 @@ def run():
             {"name": "processing_time", "type": "TIMESTAMP"}
         ]
     }
-
-
-
 
 
     with beam.Pipeline(options=options) as p:

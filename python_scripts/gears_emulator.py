@@ -6,7 +6,7 @@ import json
 
 def match_stats():
     """Emulator to create match stats"""
-    # To make ID unique 
+    # generate a player
     id_generator = random.randint(1, 100000)
     # generate score
     score = random.randint(0,15000)

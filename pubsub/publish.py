@@ -24,11 +24,11 @@ def message_brokering(publisher):
 
     """Publish data to topic continously"""
 
-    EVENTS_PER_SEC = 25
+    EVENTS_PER_SEC = 50
     SLEEP = 1 / EVENTS_PER_SEC
 
     i = 0
-    while i <= 100000:
+    while i <= 2000000:
         publish_data_to_topic(publisher)
         time.sleep(SLEEP)
         i += 1
